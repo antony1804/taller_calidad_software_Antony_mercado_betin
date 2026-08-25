@@ -1,6 +1,6 @@
-# Sistema de Registro e Inicio de Sesión
+# Sistema de Registro y Gestión de Productos
 
-Sistema web sencillo para registrar usuarios e iniciar sesión mediante una base de datos.
+Sistema web desarrollado en PHP que permite registrar usuarios, iniciar sesión y gestionar productos mediante una conexión a una base de datos MySQL.
 
 ## Tecnologías utilizadas
 
@@ -12,22 +12,49 @@ Sistema web sencillo para registrar usuarios e iniciar sesión mediante una base
 
 ## Funcionalidades
 
+### Usuarios
+
 - Registro de usuarios
 - Inicio de sesión
 - Validación de campos
-- Conexión con base de datos MySQL
 - Verificación de usuarios
-- Página de inicio del sistema
+- Conexión con base de datos MySQL
+- Página principal del sistema
+
+### Gestión de productos
+
+- Crear productos
+- Ver productos registrados
+- Editar productos
+- Eliminar productos
+- Filtrar productos por categoría
+- Actualizar información de productos
+- Conexión de las operaciones CRUD con MySQL
+
+## Operaciones CRUD
+
+El sistema implementa las principales operaciones CRUD para la gestión de productos:
+
+- **Create:** Crear nuevos productos.
+- **Read:** Consultar y visualizar productos.
+- **Update:** Editar productos existentes.
+- **Delete:** Eliminar productos.
 
 ## Estructura del proyecto
 
 ```text
-Proyecto/
+calidadSoftware/
 │
-├── login.php
-├── registro.php
-├── inicio.php
+├── actualizar_producto.php
+├── conexion.php
 ├── controller.php
 ├── controllerRegis.php
-├── conexion.php
-└── css.css
+├── crear_producto.php
+├── css.css
+├── css2.css
+├── css3.css
+├── editar_producto.php
+├── eliminar_producto.php
+├── inicio.php
+├── login.php
+└── register.phps
