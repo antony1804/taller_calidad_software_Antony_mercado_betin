@@ -65,8 +65,8 @@ $productos = $result->fetch_all(MYSQLI_ASSOC);
     <h2>Productos</h2>
  
     <form class="filtro" method="GET">
-        <label style="margin:0;">Filtrar por categoría:</label>
-        <select name="categoria" onchange="this.form.submit()">
+        <label for="categoria-filtro" style="margin:0;">Filtrar por categoría:</label>
+        <select id="categoria-filtro" name="categoria" onchange="this.form.submit()">
             <option value="">-- Todas --</option>
             <?php foreach ($categorias as $cat): ?>
                 <option value="<?= htmlspecialchars($cat['categoria']) ?>" <?= $filtro === $cat['categoria'] ? 'selected' : '' ?>>

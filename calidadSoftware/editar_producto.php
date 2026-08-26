@@ -35,17 +35,17 @@ if (!$producto) {
     <form action="actualizar_producto.php" method="POST">
         <input type="hidden" name="id" value="<?= $producto['id'] ?>">
  
-        <label>Nombre</label>
-        <input type="text" name="nombre" required value="<?= htmlspecialchars($producto['nombre']) ?>">
+        <label for="nombre">Nombre</label>
+        <input type="text" id="nombre" name="nombre" required value="<?= htmlspecialchars($producto['nombre']) ?>">
  
-        <label>Categoría</label>
-        <input type="text" name="categoria" required value="<?= htmlspecialchars($producto['categoria']) ?>">
+        <label for="categoria">Categoría</label>
+        <input type="text" id="categoria" name="categoria" required value="<?= htmlspecialchars($producto['categoria']) ?>">
  
-        <label>Precio</label>
-        <input type="number" step="0.01" name="precio" required value="<?= htmlspecialchars($producto['precio']) ?>">
+        <label for="precio">Precio</label>
+        <input type="number" id="precio" step="0.01" name="precio" required value="<?= htmlspecialchars($producto['precio']) ?>">
  
-        <label>Descripción</label>
-        <textarea name="descripcion" rows="3"><?= htmlspecialchars($producto['descripcion']) ?></textarea>
+        <label for="descripcion">Descripción</label>
+        <textarea id="descripcion" name="descripcion" rows="3"><?= htmlspecialchars($producto['descripcion']) ?></textarea>
  
         <button type="submit">Actualizar producto</button>
         <a class="cancelar" href="inicio.php">Cancelar</a>
